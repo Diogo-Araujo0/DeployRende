@@ -1,0 +1,38 @@
+Key,Id,English(en),Danish(da),Portuguese(pt),Turkish(tr)
+BackButton,304479119175680,Back,Tilbage,Retroceder,Geri
+DoorUIAnalysisDescription,318088184426496,Review the case and get ready for the assessment.,Gennemgå sagen og gør dig klar til vurderingen.,Revê o caso e prepara-te para a consulta.,Vakayı inceleyin ve değerlendirmeye hazırlanın.
+DoorUIAnalysisSituationContext,317362540474368,Situation Context,Situationskontekst,Contexto da Situação,Durum Bağlamı
+DoorUISettingsDescription,315434792218624,Choose your practice settings and click 'Start' to begin the analysis.,Vælg dine træningsindstillinger og klik på 'Start' for at begynde analysen.,Escolhe as tuas definições de treino e clica em 'Começar' para iniciar a análise.,Uygulama ayarlarınızı seçin ve analize başlamak için 'Başlat'a tıklayın.
+EvaluationUICoverageOfTopics,347372215169024,Coverage of Required Topics,Dækning af Påkrævede Emner,Cobertura dos Tópicos Obrigatórios,Gerekli Konuların Kapsamı
+EvaluationUITitle,346156911390720,Evaluation Results,Evalueringsresultater,Resultado da Avaliação,Değerlendirme Sonuçları
+ExitMenuCancel,345438527778816,Cancel Session,Annuller Session,Cancelar,Oturumu İptal Et
+ExitMenuCancelSessionConfirmCancel,635714764894208,"Yes, Cancel Session","Ja, Annuller Session","Sim, Cancelar Sessão","Evet, Oturumu İptal Et"
+ExitMenuCancelSessionDescription,635375672193024,Canceling the session will discard all current progress and return you to the main menu. Are you sure you want to proceed?,"Annullering af sessionen vil kassere al nuværende fremgang og returnere dig til hovedmenuen. Er du sikker på, at du vil fortsætte?",Cancelar a sessão irá descartar todo o progresso atual e levá-lo de volta ao menu principal. Tem a certeza de que quer continuar?,Oturumu iptal etmek mevcut tüm ilerlemeyi siler ve ana menüye dönersiniz. Devam etmek istediğinizden emin misiniz?
+ExitMenuCancelSessionSubtitle,634919856205824,This action cannot be undone.,Denne handling kan ikke fortrydes.,Esta ação não pode ser revertida.,Bu eylem geri alınamaz.
+ExitMenuCancelSessionTitle,634683767222272,Cancel Session?,Annuller Session?,Cancelar Sessão?,Oturumu İptal Et?
+ExitMenuDescription,345162890702848,"You can cancel to exit the current case and go back to the main menu, or finish to complete the case early and see your evaluation results.","Du kan annullere for at forlade den nuværende sag og gå tilbage til hovedmenuen, eller afslutte for at gennemføre sagen tidligt og se dine evalueringsresultater.","Pode cancelar para sair do caso atual e voltar ao menu principal, ou terminar para completar o caso antecipadamente e ver os resultados da sua avaliação.","Mevcut vakadan çıkmak ve ana menüye dönmek için iptal edebilir, ya da vakayı erken tamamlayıp değerlendirme sonuçlarınızı görmek için bitirebilirsiniz."
+ExitMenuFinish,345464918339584,Finish Session,Afslut Session,Terminar,Oturumu Bitir
+ExitMenuFinishSessionConfirmFinish,655487422787584,"Yes, Finish Session","Ja, Afslut Session","Sim, Terminar Sessão","Evet, Oturumu Bitir"
+ExitMenuFinishSessionDescription,655114297503744,Finishing the session early will end the current case and take you directly to the evaluation process to review your performance. Are you sure you want to proceed?,"At afslutte sessionen tidligt vil afslutte den nuværende sag og tage dig direkte til evalueringsprocessen for at gennemgå din præstation. Er du sikker på, at du vil fortsætte?","Se terminar a sessão antecipadamente, o caso atual será encerrado e será redirecionado para o processo de avaliação para analisar o seu desempenho. Tem a certeza de que pretende prosseguir?",Oturumu erken bitirmek mevcut vakayı sonlandırır ve performansınızı incelemek için doğrudan değerlendirme sürecine yönlendirir. Devam etmek istediğinizden emin misiniz?
+ExitMenuFinishSessionSubtitle,654906415214592,Complete your current session.,Fuldfør din nuværende session.,Conclua a sua sessão atual.,Mevcut oturumunuzu tamamlayın.
+ExitMenuFinishSessionTitle,653987124441088,Finish Session?,Afslut Session?,Terminar Sessão?,Oturumu Bitir?
+ExitMenuSubtitle,344921185546240,Control Panel,Kontrolpanel,Painel de Controlo,Kontrol Paneli
+ExitMenuTitle,344534034509824,Exit Session,Forlad Session,Sair da Sessão,Oturumdan Çık
+GuidedModeToggle,313803572867072,Guided Mode,Guidet Tilstand,Modo Guiado,Rehberli Mod
+GuidedModeToggleDescription,313933621456896,Real-time feedback and contextual tips.,Realtids-feedback og kontekstuelle tips.,Apoio em tempo real com dicas adaptadas ao contexto.,Gerçek zamanlı geri bildirim ve bağlamsal ipuçları.
+GuidedModeUIAskedTag,328287985168384,ASKED,SPURGT,FEITA,SORULDU
+GuidedModeUIDimensions,321648385159168,Dimensions,Dimensioner,Dimensões,Boyutlar
+GuidedModeUIMarkAsAskedTag,328336198692864,MARK AS ASKED,MARKER SOM SPURGT,MARCAR COMO FEITA,SORULDU OLARAK İŞARETLE
+GuidedModeUIQuestionsAskedProgress,327254173118464,{0} of {1} questions asked,{0} af {1} spørgsmål spurgt,{0} de {1} perguntas feitas,{0} / {1} soru soruldu
+HomeButton,290997678206976,Home,Hjem,Início,Ana Sayfa
+LoadingAnim,307930125398016,Gathering data Please wait...,Indsamler data Vent venligst...,A recolher os dados Por favor aguarde...,Veriler toplanıyor Lütfen bekleyin...
+Next,349743200694272,Next,Næste,Seguinte,İleri
+Previous,349675060031488,Previous,Forrige,Anterior,Önceki
+SkipButton,318583842107392,Skip,Spring over,Avançar,Atla
+StartButton,312960928804864,Start,Start,Começar,Başlat
+TimedModeToggle,314241563062272,Timed Mode,Tidsindstillet Tilstand,Modo Cronometrado,Zamanlı Mod
+TimedModeToggleDescription,314261259513856,Realistic time constraints and performance tracking.,Realistiske tidsbegrænsninger og præstationssporing.,Restrições de tempo realistas e controlo de desempenho.,Gerçekçi zaman kısıtlamaları ve performans takibi.
+LanguageSettings,1.3356E+16,Language Settings,Sprogindstillinger,Opções de Idioma,Dil Ayarları
+LanguageSettingsDescription,1.33564E+16,Choose your preferred language.,Vælg dit foretrukne sprog.,Selecione o idioma pretendido.,Tercih ettiğiniz dili seçin.
+Confirm,1.33568E+16,Confirm,Bekræft,Confirmar,Onayla
+MainMenu_Home,1.33576E+16,Home,Hjem,Início,Ana Sayfa

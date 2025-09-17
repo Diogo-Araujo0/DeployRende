@@ -1,0 +1,48 @@
+erDiagram
+  professions ||--o{ training_types : has
+  professions ||--o{ exam_sets : has
+  professions ||--o{ cases : has
+
+  training_types }o--|| professions : belongs_to
+  training_types ||--o{ case_types : has
+  training_types ||--o{ cases : has
+
+  case_types }o--|| training_types : belongs_to
+  case_types ||--o{ specialties : has
+  case_types ||--o{ cases : has
+
+  specialties }o--|| case_types : belongs_to
+  specialties ||--o{ cases : has
+  specialties ||--o{ diseases : has
+
+  exam_sets }o--|| professions : belongs_to
+
+  cases }o--|| professions : belongs_to
+  cases }o--|| training_types : belongs_to
+  cases }o--|| case_types : belongs_to
+  cases }o--|| specialties : belongs_to
+
+  evaluation_criteria ||--o{ case_evaluation_criteria : has
+  cases ||--o{ case_evaluation_criteria : has
+  case_evaluation_criteria }o--|| cases : belongs_to
+  case_evaluation_criteria }o--|| evaluation_criteria : belongs_to
+  case_evaluation_criteria ||--o{ case_criteria_guided_questions : has
+  case_criteria_guided_questions }o--|| case_evaluation_criteria : belongs_to
+
+  diseases }o--|| specialties : belongs_to
+
+  %% Pseudo relations (string identifiers; no FK constraints)
+  patients ||..o{ cases : "patient_avatar_id -> avatar_id"
+  clinical_scenes ||..o{ cases : "clinical_scene_id -> scene_id"
+
+  %% Translation tables (all translatable fields moved here; EN stored here too)
+  profession_translations }o--|| professions : belongs_to
+  training_type_translations }o--|| training_types : belongs_to
+  case_type_translations }o--|| case_types : belongs_to
+  specialty_translations }o--|| specialties : belongs_to
+  exam_set_translations }o--|| exam_sets : belongs_to
+  disease_translations }o--|| diseases : belongs_to
+  patient_translations }o--|| patients : belongs_to
+  evaluation_criterion_translations }o--|| evaluation_criteria : belongs_to
+  case_translations }o--|| cases : belongs_to
+  case_criteria_guided_question_translations }o--|| case_criteria_guided_questions : belongs_to

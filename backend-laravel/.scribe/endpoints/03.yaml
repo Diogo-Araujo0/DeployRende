@@ -1,0 +1,334 @@
+name: Specialties
+description: 'Endpoints para gestão de especialidades (listar, criar, ver, atualizar, remover).'
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/v1/specialties/by-case-type
+    metadata:
+      groupName: Specialties
+      groupDescription: 'Endpoints para gestão de especialidades (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Listar especialidades por tipo de caso'
+      description: 'Retorna a lista de especialidades filtrada por tipo de caso.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters:
+      case_type_id:
+        name: case_type_id
+        description: 'Filtrar especialidades por tipo de caso.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanQueryParameters:
+      case_type_id: 17
+    bodyParameters:
+      case_type_id:
+        name: case_type_id
+        description: 'The <code>id</code> of an existing record in the case_types table.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      case_type_id: 17
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"description": "Select a specialty for ''nome do case_type'' practice:", "specialties": [{...}]}'
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - GET
+    uri: api/v1/specialties
+    metadata:
+      groupName: Specialties
+      groupDescription: 'Endpoints para gestão de especialidades (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Listar todas as especialidades'
+      description: 'Retorna a lista de especialidades disponíveis.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"data":[{"id":1,"name":"cardiology","case_type_id":1,"enabled":true,"icon":null,"created_at":null,"updated_at":null},{"id":2,"name":"pulmonology","case_type_id":1,"enabled":true,"icon":null,"created_at":null,"updated_at":null},{"id":3,"name":"hepatology","case_type_id":1,"enabled":true,"icon":null,"created_at":null,"updated_at":null},{"id":4,"name":"critical_care","case_type_id":2,"enabled":true,"icon":null,"created_at":null,"updated_at":null}]}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - POST
+    uri: api/v1/specialties
+    metadata:
+      groupName: Specialties
+      groupDescription: 'Endpoints para gestão de especialidades (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Criar uma nova especialidade'
+      description: 'Cria uma nova especialidade na base de dados.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: 'Nome da especialidade.'
+        required: true
+        example: consequatur
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+      case_type_id:
+        name: case_type_id
+        description: 'ID do tipo de caso associado.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      name: consequatur
+      case_type_id: 17
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/v1/specialties/{id}'
+    metadata:
+      groupName: Specialties
+      groupDescription: 'Endpoints para gestão de especialidades (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Ver detalhes de uma especialidade'
+      description: 'Retorna os detalhes de uma especialidade específica pelo ID.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID da especialidade.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 404
+        content: |-
+          {
+              "message": "No query results for model [App\\Models\\Specialty] 17"
+          }
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/v1/specialties/{id}'
+    metadata:
+      groupName: Specialties
+      groupDescription: 'Endpoints para gestão de especialidades (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Atualizar uma especialidade'
+      description: 'Atualiza os dados de uma especialidade existente.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID da especialidade.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: 'Nome da especialidade.'
+        required: false
+        example: consequatur
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+      case_type_id:
+        name: case_type_id
+        description: 'ID do tipo de caso associado.'
+        required: false
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      name: consequatur
+      case_type_id: 17
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/v1/specialties/{id}'
+    metadata:
+      groupName: Specialties
+      groupDescription: 'Endpoints para gestão de especialidades (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Remover uma especialidade'
+      description: 'Remove uma especialidade da base de dados pelo ID.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID da especialidade.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []

@@ -1,0 +1,272 @@
+name: 'Exam Sets'
+description: 'Endpoints para gestão de conjuntos de exames (listar, criar, ver, atualizar, remover).'
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/v1/exam-sets
+    metadata:
+      groupName: 'Exam Sets'
+      groupDescription: 'Endpoints para gestão de conjuntos de exames (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Listar todos os conjuntos de exames'
+      description: 'Retorna a lista de conjuntos de exames disponíveis.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"data":[{"id":1,"name":"General Clinical Skills Assessment","profession_id":1,"case_count":8,"duration_minutes":80,"case_types":"[\"history_taking\",\"clinical_examination\",\"diagnosis\"]","system_generated":null,"created_at":null,"updated_at":null},{"id":2,"name":"Neurology Focused Assessment","profession_id":1,"case_count":6,"duration_minutes":60,"case_types":"[\"history_taking\",\"clinical_examination\"]","system_generated":null,"created_at":null,"updated_at":null},{"id":3,"name":"System Generated","profession_id":1,"case_count":null,"duration_minutes":null,"case_types":"[\"history_taking\",\"clinical_examination\",\"diagnosis\",\"counselling\"]","system_generated":"{\"available\":true,\"maxCases\":20,\"caseTypes\":[\"history_taking\",\"clinical_examination\",\"diagnosis\",\"counselling\"]}","created_at":null,"updated_at":null}]}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - POST
+    uri: api/v1/exam-sets
+    metadata:
+      groupName: 'Exam Sets'
+      groupDescription: 'Endpoints para gestão de conjuntos de exames (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Criar um novo conjunto de exames'
+      description: 'Cria um novo conjunto de exames na base de dados.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: 'Nome do conjunto de exames.'
+        required: true
+        example: consequatur
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+      profession_id:
+        name: profession_id
+        description: 'ID da profissão associada.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      name: consequatur
+      profession_id: 17
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/v1/exam-sets/{id}'
+    metadata:
+      groupName: 'Exam Sets'
+      groupDescription: 'Endpoints para gestão de conjuntos de exames (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Ver detalhes de um conjunto de exames'
+      description: 'Retorna os detalhes de um conjunto de exames específico pelo ID.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID do conjunto de exames.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 404
+        content: |-
+          {
+              "message": "No query results for model [App\\Models\\ExamSet] 17"
+          }
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/v1/exam-sets/{id}'
+    metadata:
+      groupName: 'Exam Sets'
+      groupDescription: 'Endpoints para gestão de conjuntos de exames (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Atualizar um conjunto de exames'
+      description: 'Atualiza os dados de um conjunto de exames existente.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID do conjunto de exames.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: 'Nome do conjunto de exames.'
+        required: false
+        example: consequatur
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+      profession_id:
+        name: profession_id
+        description: 'ID da profissão associada.'
+        required: false
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      name: consequatur
+      profession_id: 17
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/v1/exam-sets/{id}'
+    metadata:
+      groupName: 'Exam Sets'
+      groupDescription: 'Endpoints para gestão de conjuntos de exames (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Remover um conjunto de exames'
+      description: 'Remove um conjunto de exames da base de dados pelo ID.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID do conjunto de exames.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []

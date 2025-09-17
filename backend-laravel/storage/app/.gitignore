@@ -1,0 +1,7 @@
+*
+!private/
+!public/
+!localization/
+!localization/*.json
+!localization/*.csv
+!.gitignore

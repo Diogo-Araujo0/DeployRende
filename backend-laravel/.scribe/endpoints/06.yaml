@@ -1,0 +1,334 @@
+name: 'Detalhes de Caso'
+description: 'Endpoints para gestão de detalhes de casos clínicos (listar, criar, ver, atualizar, remover).'
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/v1/case-details/by-case
+    metadata:
+      groupName: 'Detalhes de Caso'
+      groupDescription: 'Endpoints para gestão de detalhes de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Listar detalhes de caso por caso'
+      description: 'Retorna a lista de detalhes de caso filtrada por case_id.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters:
+      case_id:
+        name: case_id
+        description: 'Filtrar detalhes por caso.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanQueryParameters:
+      case_id: 17
+    bodyParameters:
+      case_id:
+        name: case_id
+        description: 'The <code>id</code> of an existing record in the case_models table.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      case_id: 17
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: '[{...}]'
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - GET
+    uri: api/v1/case-details
+    metadata:
+      groupName: 'Detalhes de Caso'
+      groupDescription: 'Endpoints para gestão de detalhes de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Listar todos os detalhes de casos'
+      description: 'Retorna a lista de detalhes de casos disponíveis.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"data":[{"id":1,"case_id":1,"patient_avatar_id":"man-30","clinical_scene_id":"office","outfit":"dressed","description":"For the past two weeks, the patient has been experiencing intermittent chest tightness. The patient noticed occasional shortness of breath and increased fatigue.","patient_prompt":"You are Samuel Thompson, a 45-year-old marketing executive visiting a doctor''s office. ...","condition_name":"Angina","checklist":"[]","physical_exams":"[]","settings":"{\"durationMinutes\":8,\"preparationMinutes\":2,\"warningMinutes\":2}","created_at":null,"updated_at":null}]}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - POST
+    uri: api/v1/case-details
+    metadata:
+      groupName: 'Detalhes de Caso'
+      groupDescription: 'Endpoints para gestão de detalhes de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Criar um novo detalhe de caso'
+      description: 'Cria um novo detalhe de caso na base de dados.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      case_id:
+        name: case_id
+        description: 'ID do caso associado.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+      description:
+        name: description
+        description: 'Descrição do detalhe.'
+        required: true
+        example: 'Dolores dolorum amet iste laborum eius est dolor.'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      case_id: 17
+      description: 'Dolores dolorum amet iste laborum eius est dolor.'
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/v1/case-details/{id}'
+    metadata:
+      groupName: 'Detalhes de Caso'
+      groupDescription: 'Endpoints para gestão de detalhes de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Ver detalhes de um detalhe de caso'
+      description: 'Retorna os detalhes de um detalhe de caso específico pelo ID.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID do detalhe de caso.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 404
+        content: |-
+          {
+              "message": "No query results for model [App\\Models\\CaseDetail] 17"
+          }
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/v1/case-details/{id}'
+    metadata:
+      groupName: 'Detalhes de Caso'
+      groupDescription: 'Endpoints para gestão de detalhes de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Atualizar um detalhe de caso'
+      description: 'Atualiza os dados de um detalhe de caso existente.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID do detalhe de caso.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      case_id:
+        name: case_id
+        description: 'ID do caso associado.'
+        required: false
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+      description:
+        name: description
+        description: 'Descrição do detalhe.'
+        required: false
+        example: 'Dolores dolorum amet iste laborum eius est dolor.'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      case_id: 17
+      description: 'Dolores dolorum amet iste laborum eius est dolor.'
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/v1/case-details/{id}'
+    metadata:
+      groupName: 'Detalhes de Caso'
+      groupDescription: 'Endpoints para gestão de detalhes de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Remover um detalhe de caso'
+      description: 'Remove um detalhe de caso da base de dados pelo ID.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID do detalhe de caso.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []

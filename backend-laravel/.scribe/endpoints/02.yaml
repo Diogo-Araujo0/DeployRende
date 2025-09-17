@@ -1,0 +1,334 @@
+name: 'Tipos de Caso'
+description: 'Endpoints para gestão de tipos de casos clínicos (listar, criar, ver, atualizar, remover).'
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/v1/case-types/by-training-type
+    metadata:
+      groupName: 'Tipos de Caso'
+      groupDescription: 'Endpoints para gestão de tipos de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Listar tipos de caso por tipo de treino'
+      description: 'Retorna a lista de tipos de caso filtrada por tipo de treino.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters:
+      training_type_id:
+        name: training_type_id
+        description: 'Filtrar tipos de caso por tipo de treino.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanQueryParameters:
+      training_type_id: 17
+    bodyParameters:
+      training_type_id:
+        name: training_type_id
+        description: 'The <code>id</code> of an existing record in the training_types table.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      training_type_id: 17
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"description": "Choose the skill you want to focus on:", "case_types": [{...}]}'
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - GET
+    uri: api/v1/case-types
+    metadata:
+      groupName: 'Tipos de Caso'
+      groupDescription: 'Endpoints para gestão de tipos de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Listar todos os tipos de casos'
+      description: 'Retorna a lista de tipos de casos disponíveis.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"data":[{"id":1,"name":"history_taking","training_type_id":1,"enabled":true,"icon":null,"created_at":null,"updated_at":null},{"id":2,"name":"icu_procedures","training_type_id":7,"enabled":true,"icon":null,"created_at":null,"updated_at":null}]}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - POST
+    uri: api/v1/case-types
+    metadata:
+      groupName: 'Tipos de Caso'
+      groupDescription: 'Endpoints para gestão de tipos de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Criar um novo tipo de caso'
+      description: 'Cria um novo tipo de caso na base de dados.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: 'Nome do tipo de caso.'
+        required: true
+        example: consequatur
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+      description:
+        name: description
+        description: 'Descrição do tipo.'
+        required: false
+        example: 'Dolores dolorum amet iste laborum eius est dolor.'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      name: consequatur
+      description: 'Dolores dolorum amet iste laborum eius est dolor.'
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/v1/case-types/{id}'
+    metadata:
+      groupName: 'Tipos de Caso'
+      groupDescription: 'Endpoints para gestão de tipos de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Ver detalhes de um tipo de caso'
+      description: 'Retorna os detalhes de um tipo de caso específico pelo ID.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID do tipo de caso.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 404
+        content: |-
+          {
+              "message": "No query results for model [App\\Models\\CaseType] 17"
+          }
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/v1/case-types/{id}'
+    metadata:
+      groupName: 'Tipos de Caso'
+      groupDescription: 'Endpoints para gestão de tipos de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Atualizar um tipo de caso'
+      description: 'Atualiza os dados de um tipo de caso existente.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID do tipo de caso.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: 'Nome do tipo de caso.'
+        required: false
+        example: consequatur
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+      description:
+        name: description
+        description: 'Descrição do tipo.'
+        required: false
+        example: 'Dolores dolorum amet iste laborum eius est dolor.'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      name: consequatur
+      description: 'Dolores dolorum amet iste laborum eius est dolor.'
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/v1/case-types/{id}'
+    metadata:
+      groupName: 'Tipos de Caso'
+      groupDescription: 'Endpoints para gestão de tipos de casos clínicos (listar, criar, ver, atualizar, remover).'
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Remover um tipo de caso'
+      description: 'Remove um tipo de caso da base de dados pelo ID.'
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer Bearer {YOUR_API_BEARER_TOKEN}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID do tipo de caso.'
+        required: true
+        example: 17
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 17
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer WFTOKEN'
+    controller: null
+    method: null
+    route: null
+    custom: []
